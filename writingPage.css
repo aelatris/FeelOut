@@ -1,0 +1,18 @@
+html,body{
+    text-align: center;
+    justify-content: center;
+    background-color: rgb(204, 127, 12);
+     height: 100%;      /* parent has full height */
+    margin: 0; 
+}
+h1{
+    color: yellow;
+}
+textarea {
+      width: 70%;
+      height: 60%;
+      padding: 10px;
+      font-size: 16px;
+      margin: 10px;
+      box-sizing: border-box; /* include padding in width/height */
+}

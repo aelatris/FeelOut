@@ -1,0 +1,21 @@
+body{
+    text-align: center;
+    background-color: beige;
+}
+
+button{
+    color: white;
+    background-color: rgb(204, 127, 12);
+}
+
+#notes{
+    justify-content: center;
+    background-color: bisque;
+}
+#note_card{
+    background-color:aqua ;
+    width: 10%;
+    height: 200px;
+    border-radius: 10px;
+
+}
